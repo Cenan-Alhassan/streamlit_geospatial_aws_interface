@@ -175,9 +175,9 @@ except Exception as e:
 preload_status = st.empty()
 
 # --- RENDER MAP ---
-m = leafmap.Map(draw_control=False, measure_control=False)
+m = leafmap.Map(tiles=None, draw_control=False, measure_control=False)
 m.add_basemap("OpenStreetMap", show=False)
-m.add_basemap("CartoDB.Positron")
+m.add_basemap("Esri.WorldGrayCanvas")
 
 # Track bounds to zoom the map correctly
 layer_bounds_list = []
